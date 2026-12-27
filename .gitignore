@@ -1,0 +1,10 @@
+*.exe
+*.pdb
+*.zip
+/preview*.png
+/Source/Artwork/
+/.vs/
+/bin/
+/obj/
+*.user
+Thumbs.db
